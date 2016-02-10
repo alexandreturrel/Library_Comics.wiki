@@ -1,7 +1,5 @@
 #Welcome to the Library_Comics wiki!
 
-The wiki is just a Ctrl-C Ctrl-V from the README.md for now, it is just the beginning.
-
 Here I will post how the project is going and what I want to implement in it.
 
 ***Project status :***
